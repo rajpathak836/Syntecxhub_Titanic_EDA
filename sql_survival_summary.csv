@@ -1,0 +1,6 @@
+sex,pclass,survival_rate_percent
+female,1,100.0
+female,2,100.0
+female,3,100.0
+male,1,0.0
+male,3,0.0

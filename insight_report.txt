@@ -1,0 +1,7 @@
+
+Titanic Dataset EDA – Key Insights
+
+1. Female passengers had significantly higher survival rates than males.
+2. First-class passengers had better survival chances compared to lower classes.
+3. Missing age values were filled using median for accuracy.
+4. Passenger class strongly influenced survival probability.
